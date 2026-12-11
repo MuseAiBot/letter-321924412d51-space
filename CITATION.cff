@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use letter-321924412d51-space, please cite it as below."
+type: software
+title: letter-321924412d51-space
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Backup snapshot of the FED OneKey Grammar Muse space. Saved Dec 10, 2026."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/letter-321924412d51-space"
+url: "https://museaibot.github.io/letter-321924412d51-space/"
+license: MIT
+keywords:
+  - museai
+  - museaibot
